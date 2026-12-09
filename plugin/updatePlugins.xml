@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugins>
+  <plugin id="app.osmosoft.service-visualizer" url="https://visualizer.osmosoft.app/plugin/service-visualizer-intellij-0.2.19.zip" version="0.2.19">
+    <idea-version since-build="253"/>
+    <name>Service Visualizer</name>
+    <vendor></vendor>
+    <description><![CDATA[<p>A zoomable map of how a backend service works: where data comes in, how it is processed and where it goes.
+    Zoom from the service and its neighbours (callers, queues, databases, downstream APIs) down to each component's
+    rules, and highlight any end-to-end flow.</p>
+
+    <p>The diagram is a <a href="https://likec4.dev">LikeC4</a> model kept in the repo, <code>docs/architecture/*.c4</code>.
+    The <b>Service Diagram</b> tool window draws it and redraws it as you edit, unsaved text included.</p>
+
+    <ul>
+      <li><b>Navigation:</b> source paths in the diagram open the code.</li>
+      <li><b>Code Check</b> lists what the IDE's analysis of the Java code finds that the diagram misses: endpoints,
+      listeners, scheduled jobs, outbound clients.</li>
+      <li><b>Update with Agent</b> has an AI agent you already have installed (Claude Code, GitHub Copilot CLI, Codex or Junie)
+      draw or update the diagram from the code, following the
+      <a href="https://github.com/OctoOsmo/service-diagram-skills">service-diagram skills</a>.</li>
+    </ul>
+
+    <p><b>What runs on your machine.</b> The plugin needs Node.js 18 or newer to read the model; the viewer runs
+    inside the IDE on <code>127.0.0.1</code>. Update with Agent runs only when you click it, in the project
+    folder, without asking for each step: Claude Code may edit files and run shell commands, Copilot CLI may use all its tools,
+    Codex writes only inside the project. Prompts and extra arguments are in <i>Settings | Tools | Service Visualizer</i>.
+    Before the first run the plugin asks to install its skills into <code>~/.service-visualizer</code> and link them into
+    the skills folders of your agents (<code>~/.claude</code>, <code>~/.copilot</code>, <code>~/.codex</code>,
+    <code>~/.junie</code>); your own skills of the same name are kept.</p>
+
+    <p>Open source, MIT license. <a href="https://visualizer.osmosoft.app/">Live example</a></p>]]></description>
+  </plugin>
+</plugins>
